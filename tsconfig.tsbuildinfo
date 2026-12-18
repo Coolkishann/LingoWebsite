@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/ui/block-feature.tsx","./src/components/ui/iphone-mockups.tsx","./src/components/ui/subh.tsx","./src/lib/utils.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/ui/block-feature.tsx","./src/components/ui/iphone-mockups.tsx","./src/components/ui/privacy-visuals.tsx","./src/components/ui/subh.tsx","./src/lib/utils.ts"],"version":"5.9.3"}
