@@ -232,7 +232,7 @@ export default function App() {
 
       <main id="top">
         {/* Hero Band with ShaderBackground + Handheld Mockup anchored flush right/bottom */}
-        <section className="relative overflow-hidden border-b border-[#ebe6df] bg-canvas lg:min-h-[700px]">
+        <section className="relative overflow-hidden border-b border-[#ebe6df] bg-canvas lg:min-h-[740px]">
           <ShaderBackground className="pointer-events-none absolute inset-0 h-full w-full opacity-55" />
           <div
             aria-hidden="true"
@@ -240,7 +240,7 @@ export default function App() {
           />
 
           <div className="relative z-10 mx-auto max-w-[1200px] px-6 pt-28 pb-10 lg:pt-36 lg:pb-28">
-            <div className="max-w-[560px]">
+            <div className="max-w-[540px]">
               <span className="inline-block rounded-full border border-[#e6dfd8] bg-[#efe9de]/90 px-3.5 py-1 text-[13px] font-medium text-[#141413]">
                 Android 10+ · Keeps Gboard intact
               </span>
@@ -276,12 +276,12 @@ export default function App() {
             </div>
           </div>
 
-          {/* Flush bottom-right handheld mockup so cropped sleeve meets viewport edge */}
-          <div className="relative z-10 flex justify-end lg:pointer-events-none lg:absolute lg:right-0 lg:bottom-0 lg:w-[48%] xl:w-[45%]">
+          {/* Flush bottom-right handheld mockup bounded below navbar so top never clips */}
+          <div className="relative z-10 flex justify-end lg:pointer-events-none lg:absolute lg:top-20 lg:right-0 lg:bottom-0 lg:items-end">
             <img
               src="/images/LingoFloat App Handheld Mockup.png"
               alt="Hand holding phone showing LingoFloat Style screen"
-              className="h-auto w-[88%] max-w-[520px] object-contain object-right-bottom drop-shadow-[0_24px_48px_rgba(20,20,19,0.14)] lg:w-full lg:max-w-[600px]"
+              className="block h-auto w-[86%] max-w-[440px] object-contain object-right-bottom drop-shadow-[0_24px_48px_rgba(20,20,19,0.14)] lg:h-full lg:max-h-[650px] lg:w-auto lg:max-w-none"
             />
           </div>
         </section>
@@ -305,9 +305,9 @@ export default function App() {
               </p>
             </div>
 
-            <div className="mt-14 grid items-end gap-8 lg:grid-cols-3">
+            <div className="mt-14 grid gap-8 lg:grid-cols-3 lg:items-stretch">
               {/* 1. Transparent Splash Screen iPhone Mockup */}
-              <div className="reveal-on-scroll flex flex-col items-center rounded-[20px] border border-[#e6dfd8] bg-[#f5f0e8] px-6 pt-8 pb-0">
+              <div className="reveal-on-scroll flex flex-col items-center justify-between overflow-hidden rounded-[20px] border border-[#e6dfd8] bg-[#f5f0e8] px-6 pt-8 pb-0">
                 <div className="mb-6 text-center">
                   <span className="rounded-full bg-[#e0e7ff] px-3 py-1 text-xs font-medium text-lingo">
                     Splash screen
@@ -319,15 +319,15 @@ export default function App() {
                     Clean logo &amp; wordmark on warm cream canvas.
                   </p>
                 </div>
-                <SplashPhoneMockup className="max-w-[260px]" />
+                <SplashPhoneMockup className="mt-auto max-w-[260px]" />
               </div>
 
-              {/* 2. Home Dashboard Phone Mockup */}
+              {/* 2. Home Dashboard Phone Mockup (flush to bottom edge) */}
               <div
-                className="reveal-on-scroll flex flex-col items-center rounded-[20px] border border-[#e6dfd8] bg-[#efe9de] px-6 pt-8 pb-6"
+                className="reveal-on-scroll flex flex-col items-center justify-between overflow-hidden rounded-[20px] border border-[#e6dfd8] bg-[#efe9de] px-4 pt-8 pb-0"
                 style={{ transitionDelay: "120ms" }}
               >
-                <div className="mb-6 text-center">
+                <div className="mb-4 px-2 text-center">
                   <span className="rounded-full bg-canvas px-3 py-1 text-xs font-medium text-[#141413]">
                     Home dashboard
                   </span>
@@ -341,13 +341,13 @@ export default function App() {
                 <img
                   src="/images/LingoFloat App Phone Mockup.png"
                   alt="LingoFloat Home screen showing word counter and permissions"
-                  className="h-auto w-full max-w-[300px] object-contain drop-shadow-[0_18px_36px_rgba(20,20,19,0.12)]"
+                  className="mt-auto block h-auto w-[112%] max-w-[390px] translate-x-[7%] object-contain object-bottom drop-shadow-[0_18px_36px_rgba(20,20,19,0.12)]"
                 />
               </div>
 
               {/* 3. Upright Tone Selector iPhone Mockup */}
               <div
-                className="reveal-on-scroll flex flex-col items-center rounded-[20px] border border-[#e6dfd8] bg-[#f5f0e8] px-6 pt-8 pb-6"
+                className="reveal-on-scroll flex flex-col items-center justify-between rounded-[20px] border border-[#e6dfd8] bg-[#f5f0e8] px-6 pt-8 pb-6"
                 style={{ transitionDelay: "220ms" }}
               >
                 <div className="mb-6 text-center">
