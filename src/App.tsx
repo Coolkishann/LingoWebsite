@@ -183,7 +183,8 @@ export default function App() {
 
           <div className="flex items-center gap-3">
             <a
-              href="#download"
+              href="/assets/Lingo.apk"
+              download="LingoFloat.apk"
               className="hidden h-9 items-center justify-center rounded-lg bg-lingo px-4 text-sm font-medium text-white shadow-sm active:bg-lingo-active md:inline-flex"
             >
               Get APK
@@ -220,11 +221,12 @@ export default function App() {
               </a>
             ))}
             <a
-              href="#download"
+              href="/assets/Lingo.apk"
+              download="LingoFloat.apk"
               onClick={() => setMobileMenuOpen(false)}
               className="mt-3 inline-flex h-11 items-center justify-center rounded-lg bg-lingo px-5 text-sm font-medium text-white"
             >
-              Get LingoFloat APK
+              Download LingoFloat APK
             </a>
           </div>
         </div>
@@ -257,7 +259,8 @@ export default function App() {
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="#download"
+                  href="/assets/Lingo.apk"
+                  download="LingoFloat.apk"
                   className="inline-flex h-10 items-center justify-center rounded-lg bg-lingo px-5 text-sm font-medium text-white active:bg-lingo-active"
                 >
                   Download APK
@@ -536,27 +539,28 @@ export default function App() {
                   </p>
 
                   <div className="mt-8 flex flex-wrap gap-3">
+                    <a
+                      href="/assets/Lingo.apk"
+                      download="LingoFloat.apk"
+                      className="inline-flex h-11 items-center justify-center rounded-lg bg-canvas px-5 text-sm font-medium text-[#141413] active:bg-[#efe9de]"
+                    >
+                      Download APK
+                    </a>
                     <button
                       type="button"
                       onClick={() => setShowInstallSteps((v) => !v)}
-                      className="inline-flex h-11 items-center justify-center rounded-lg bg-canvas px-5 text-sm font-medium text-[#141413] active:bg-[#efe9de]"
-                    >
-                      {showInstallSteps ? "Hide Setup Steps" : "Install Private APK"}
-                    </button>
-                    <a
-                      href="#tones"
                       className="inline-flex h-11 items-center justify-center rounded-lg border border-white/40 px-5 text-sm font-medium text-white hover:bg-white/10"
                     >
-                      Explore 8 Tones
-                    </a>
+                      {showInstallSteps ? "Hide Setup Steps" : "How to Install"}
+                    </button>
                   </div>
 
                   {showInstallSteps && (
                     <div className="mt-6 rounded-xl border border-white/20 bg-white/10 p-4 text-sm text-white/95 backdrop-blur-sm">
                       <ol className="list-inside list-decimal space-y-1.5">
-                        <li>Install the LingoFloat APK on your Android 10+ phone.</li>
-                        <li>Grant Overlay and Accessibility permissions from Home.</li>
-                        <li>Open WhatsApp, Gmail, or Telegram and tap the subtle floating icon.</li>
+                        <li>Open the downloaded LingoFloat.apk and install on Android 10+.</li>
+                        <li>Pick your preferred writing tone inside the LingoFloat app.</li>
+                        <li>Select any text in WhatsApp, Gmail, or Telegram and tap LingoFloat.</li>
                       </ol>
                     </div>
                   )}
